@@ -1,0 +1,27 @@
+package com.muzammil.jarvis.core.preferences
+
+data class UserPreferences(
+    val ownerName: String = "MUZAMMIL",
+    val assistantName: String = "Jarvis",
+    val darkTheme: Boolean = true,
+    val reduceMotion: Boolean = false,
+    val batterySaving: Boolean = false,
+    val startupAnimationEnabled: Boolean = true,
+    val startupAnimationDurationMs: Int = 2800,
+    val nameAnimationEnabled: Boolean = true,
+    val nameAnimationSpeed: Float = 1f,
+    val floatingNameOverlayEnabled: Boolean = false,
+    val floatingAssistantEnabled: Boolean = false,
+    val overlayOpacity: Float = 0.9f,
+    val overlaySize: Float = 1f,
+    val voiceSpeechRate: Float = 1f,
+    val voicePitch: Float = 1f,
+    val wakeWordEnabled: Boolean = false,
+    val languageCode: String = "en",
+    val onboardingCompleted: Boolean = false,
+    val businessModuleEnabled: Boolean = true,
+    val localAiEnabled: Boolean = false,
+    val pcHost: String = "",
+    val pcPort: Int = 8765,
+    val pcPaired: Boolean = false,
+)

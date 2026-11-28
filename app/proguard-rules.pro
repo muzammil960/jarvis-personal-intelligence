@@ -1,0 +1,10 @@
+-keep class com.muzammil.jarvis.** { *; }
+-keep class org.vosk.** { *; }
+-dontwarn org.vosk.**
+-keepattributes Signature,InnerClasses,EnclosingMethod
+-keepattributes RuntimeVisibleAnnotations,RuntimeVisibleParameterAnnotations
+-keep class dagger.hilt.** { *; }
+-keep class javax.inject.** { *; }
+-keep class * extends com.google.gson.TypeAdapter
+-dontwarn okhttp3.**
+-dontwarn okio.**
